@@ -103,3 +103,6 @@ input[type=range]{accent-color:var(--accent)}
 .app-loading .ring{width:34px;height:34px;border:3px solid rgba(255,255,255,.1);
   border-top-color:var(--accent);border-radius:50%;animation:spin .8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
+
+/* 2026-12-23 鍵盤操作焦點框 */
+:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
